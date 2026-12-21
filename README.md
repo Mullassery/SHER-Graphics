@@ -2,8 +2,16 @@
 
 Native graphics architecture for [SHER Kernel](../SHER-KERNEL): a pure-Rust software GPU reference driver, a capability-secured graphics runtime, and a real Vulkan/`ash` FFI backend.
 
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](./LICENSE)
-[![CI](../SHER-Graphics/actions/workflows/ci.yml/badge.svg)](../SHER-Graphics/actions/workflows/ci.yml)
+<!-- badges:start -->
+[![License](https://img.shields.io/github/license/Mullassery/SHER-Graphics)](https://github.com/Mullassery/SHER-Graphics/blob/main/LICENSE)
+
+[![CI](https://github.com/Mullassery/SHER-Graphics/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Mullassery/SHER-Graphics/actions/workflows/ci.yml)
+
+[![GitHub Stars](https://img.shields.io/github/stars/Mullassery/SHER-Graphics?style=social)](https://github.com/Mullassery/SHER-Graphics/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/Mullassery/SHER-Graphics?style=social)](https://github.com/Mullassery/SHER-Graphics/forks)
+[![Last Commit](https://img.shields.io/github/last-commit/Mullassery/SHER-Graphics)](https://github.com/Mullassery/SHER-Graphics/commits/main)
+[![Open Issues](https://img.shields.io/github/issues/Mullassery/SHER-Graphics)](https://github.com/Mullassery/SHER-Graphics/issues)
+<!-- badges:end -->
 
 ## What it is
 
